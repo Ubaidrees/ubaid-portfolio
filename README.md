@@ -41,7 +41,7 @@ Deployed live on Netlify: [ubaidrees-portfolio.netlify.app](https://ubaidrees-po
 - 📞 Phone: [+92 332 316 3610](tel:+923323163610)  
 - 🔗 LinkedIn: [linkedin.com/in/ubaidrees](https://linkedin.com/in/ubaidrees)  
 - 💻 GitHub: [github.com/Ubaidrees](https://github.com/Ubaidrees)  
-- 📧 Email: ubaidrees@gmail.com  
+- 📧 Email: mubaid4341@gmail.com  
 
 ---
 
