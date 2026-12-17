@@ -22,10 +22,10 @@ Deployed live on Netlify: [ubaidrees-portfolio.netlify.app](https://ubaidrees-po
 ---
 
 ## 📂 Featured Projects
-1. **RaahIQ** – Smart commute planner using real‑time traffic data and ML.  
-2. **AhqameSharyat** – Islamic study app built with Flask + React + NLP.  
-3. **Resume Analyzer** – AI career tool for keyword extraction and resume scoring.  
-4. **SMS Spam Detector** – ML classifier using Naïve Bayes & Logistic Regression.
+1. **[RaahIQ](https://github.com/Ubaidrees/raahiq)** - Smart Karachi commute planner with route planning, bus finder and traffic prediction. Live: [raahiq.streamlit.app](https://raahiq.streamlit.app)
+2. **[AhkameSharyat](https://github.com/Ubaidrees/ahkamesharyat)** - Bilingual Islamic Q&A assistant that answers with citations or clearly refuses.
+3. **[Resume Analyzer](https://github.com/Ubaidrees/resume-analyzer)** - AI career tool for keyword extraction and resume scoring. Live free: [CV Match Score on Agensi](https://www.agensi.io/skills/cv-match-score-and-missing-skills)
+4. **[SMS Spam Detector](https://github.com/Ubaidrees/sms-spam-detector)** - ML classifier using Naive Bayes and Logistic Regression.
 
 ---
 
